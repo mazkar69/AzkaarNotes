@@ -7,7 +7,6 @@ Linux server setup, security, database configuration, and package installation g
 ### Server Setup & Security
 | File | Description |
 |------|-------------|
-| [Ubuntu_Create_Sudo_User.md](Ubuntu_Create_Sudo_User.md) | Create a new sudo user on Ubuntu |
 | [Ubuntu_Fresh_Instance_Commands.md](Ubuntu_Fresh_Instance_Commands.md) | Initial commands for a fresh Ubuntu instance |
 | [Ubuntu_Set_Timezone.md](Ubuntu_Set_Timezone.md) | Set server timezone |
 | [Ubuntu_UFW_Firewall_Setup.md](Ubuntu_UFW_Firewall_Setup.md) | UFW firewall configuration |
